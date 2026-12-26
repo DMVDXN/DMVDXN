@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 230" width="1100" height="230" role="img" aria-labelledby="t">
+<title id="t">Past year of GitHub contributions drawn as an audio waveform, 290 total</title>
+<style>
+.b{fill:#1ED760;transform-box:fill-box;transform-origin:bottom;animation:eq 1.1s ease-in-out infinite alternate}
+@keyframes eq{0%{transform:scaleY(.25)}50%{transform:scaleY(1)}100%{transform:scaleY(.45)}}
+.bc{fill:#1ED760;transform-box:fill-box;transform-origin:center;animation:eq 1.1s ease-in-out infinite alternate}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ph{animation:ph 12s linear infinite}@keyframes ph{from{transform:translateX(0)}to{transform:translateX(1000px)}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#112921"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#1ED760"/><stop offset="1" stop-color="#78fbb5"/></linearGradient></defs>
+<rect x="1" y="1" width="1098" height="228" rx="20" fill="url(#bg)" stroke="#255844"/>
+<defs><linearGradient id="wv" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#0E4429"/><stop offset=".5" stop-color="#26A641"/><stop offset="1" stop-color="#1ED760"/></linearGradient></defs>
+<text x="50" y="36" fill="#1ED760" font-family="'Courier New', monospace" font-size="13" letter-spacing="3">CONTRIBUTION WAVEFORM</text>
+<text x="1050" y="36" fill="#99b0a4" font-family="'Courier New', monospace" font-size="12" text-anchor="end" letter-spacing="1">290 PLAYS · 52 WEEKS · 1 BAR = 1 WEEK</text>
+<line x1="50" y1="120" x2="1050" y2="120" stroke="#1e3b2d"/>
+<rect x="53.7" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="72.9" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="92.1" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="111.3" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="130.6" y="103.1" width="11.9" height="33.7" rx="6.0" fill="url(#wv)" opacity="0.49"/>
+<rect x="149.8" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="169.0" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="188.3" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="207.5" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="226.7" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="246.0" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="265.2" y="108.1" width="11.9" height="23.9" rx="6.0" fill="url(#wv)" opacity="0.47"/>
+<rect x="284.4" y="90.8" width="11.9" height="58.5" rx="6.0" fill="url(#wv)" opacity="0.57"/>
+<rect x="303.7" y="66.6" width="11.9" height="106.7" rx="6.0" fill="url(#wv)" opacity="0.86"/>
+<rect x="322.9" y="86.3" width="11.9" height="67.5" rx="6.0" fill="url(#wv)" opacity="0.61"/>
+<rect x="342.1" y="108.1" width="11.9" height="23.9" rx="6.0" fill="url(#wv)" opacity="0.47"/>
+<rect x="361.3" y="93.3" width="11.9" height="53.4" rx="6.0" fill="url(#wv)" opacity="0.55"/>
+<rect x="380.6" y="84.2" width="11.9" height="71.6" rx="6.0" fill="url(#wv)" opacity="0.63"/>
+<rect x="399.8" y="59.2" width="11.9" height="121.7" rx="6.0" fill="url(#wv)" opacity="0.98"/>
+<rect x="419.0" y="80.4" width="11.9" height="79.1" rx="6.0" fill="url(#wv)" opacity="0.67"/>
+<rect x="438.3" y="77.0" width="11.9" height="86.0" rx="6.0" fill="url(#wv)" opacity="0.71"/>
+<rect x="457.5" y="90.8" width="11.9" height="58.5" rx="6.0" fill="url(#wv)" opacity="0.57"/>
+<rect x="476.7" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="496.0" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="515.2" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="534.4" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="553.7" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="572.9" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="592.1" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="611.3" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="630.6" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="649.8" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="669.0" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="688.3" y="103.1" width="11.9" height="33.7" rx="6.0" fill="url(#wv)" opacity="0.49"/>
+<rect x="707.5" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="726.7" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="746.0" y="103.1" width="11.9" height="33.7" rx="6.0" fill="url(#wv)" opacity="0.49"/>
+<rect x="765.2" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="784.4" y="77.0" width="11.9" height="86.0" rx="6.0" fill="url(#wv)" opacity="0.71"/>
+<rect x="803.7" y="77.0" width="11.9" height="86.0" rx="6.0" fill="url(#wv)" opacity="0.71"/>
+<rect x="822.9" y="93.3" width="11.9" height="53.4" rx="6.0" fill="url(#wv)" opacity="0.55"/>
+<rect x="842.1" y="84.2" width="11.9" height="71.6" rx="6.0" fill="url(#wv)" opacity="0.63"/>
+<rect x="861.3" y="118.0" width="11.9" height="4.0" rx="6.0" fill="url(#wv)" opacity="0.45"/>
+<rect x="880.6" y="75.4" width="11.9" height="89.3" rx="6.0" fill="url(#wv)" opacity="0.74"/>
+<rect x="899.8" y="58.0" width="11.9" height="124.0" rx="6.0" fill="url(#wv)" opacity="1.00"/>
+<rect x="919.0" y="75.4" width="11.9" height="89.3" rx="6.0" fill="url(#wv)" opacity="0.74"/>
+<rect x="938.3" y="108.1" width="11.9" height="23.9" rx="6.0" fill="url(#wv)" opacity="0.47"/>
+<rect x="957.5" y="103.1" width="11.9" height="33.7" rx="6.0" fill="url(#wv)" opacity="0.49"/>
+<rect x="976.7" y="72.3" width="11.9" height="95.5" rx="6.0" fill="url(#wv)" opacity="0.78"/>
+<rect x="996.0" y="78.7" width="11.9" height="82.7" rx="6.0" fill="url(#wv)" opacity="0.69"/>
+<rect x="1015.2" y="88.4" width="11.9" height="63.1" rx="6.0" fill="url(#wv)" opacity="0.59"/>
+<rect x="1034.4" y="99.3" width="11.9" height="41.3" rx="6.0" fill="url(#wv)" opacity="0.51"/>
+<text x="69.2" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">JAN</text>
+<text x="146.2" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">FEB</text>
+<text x="223.1" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">MAR</text>
+<text x="319.2" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">APR</text>
+<text x="396.2" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">MAY</text>
+<text x="492.3" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">JUN</text>
+<text x="569.2" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">JUL</text>
+<text x="646.2" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">AUG</text>
+<text x="742.3" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">SEP</text>
+<text x="819.2" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">OCT</text>
+<text x="896.2" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">NOV</text>
+<text x="992.3" y="208" fill="#99b0a4" font-family="'Courier New', monospace" font-size="11">DEC</text>
+<g class="ph"><line x1="50" y1="50" x2="50" y2="190" stroke="#fff" stroke-width="2" opacity=".8"/><circle cx="50" cy="50" r="4" fill="#fff"/></g>
+</svg>
